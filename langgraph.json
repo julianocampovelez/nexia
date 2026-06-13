@@ -1,0 +1,7 @@
+{
+    "dependencies": ["."],
+    "graphs": {
+        "nexia": "./src/agents/agent.py:make_compiled_graph"
+    },
+    "env": ".env"
+}

@@ -1,0 +1,514 @@
+[
+  {
+    "texto_vectorizar": "MacBook Pro 14 - Laptop Apple para diseño profesional, procesador M3 Pro, RAM 18GB, SSD 512GB, pantalla Liquid Retina XDR de 14.2 pulgadas. Ideal para diseño gráfico, edición de video, desarrollo de software y trabajo profesional. Categoría: computadores. Marca: Apple.",
+    "payload": {
+      "id": "PROD-001",
+      "nombre": "MacBook Pro 14",
+      "categoria": "computadores",
+      "marca": "Apple",
+      "precio": 8500000,
+      "precio_display": "$8.500.000",
+      "stock": 12,
+      "keywords": ["laptop", "portatil", "apple", "diseño grafico", "video", "programacion"],
+      "segmento": "premium",
+      "specs": {
+        "procesador": "Apple M3 Pro",
+        "ram_gb": 18,
+        "almacenamiento_gb": 512,
+        "pantalla_pulgadas": 14.2,
+        "uso_recomendado": ["diseño", "video", "programación"]
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.92
+    }
+  },
+  {
+    "texto_vectorizar": "ASUS ROG Strix G16 - Laptop gamer de alto rendimiento con Intel Core i9, RAM 32GB y RTX 4070. Ideal para gaming competitivo, streaming y creación de contenido. Categoría: computadores. Marca: ASUS.",
+    "payload": {
+      "id": "PROD-002",
+      "nombre": "ASUS ROG Strix G16",
+      "categoria": "computadores",
+      "marca": "ASUS",
+      "precio": 7200000,
+      "precio_display": "$7.200.000",
+      "stock": 8,
+      "keywords": ["gaming", "streaming", "rtx", "gamer", "portatil"],
+      "segmento": "premium",
+      "specs": {
+        "procesador": "Intel Core i9-14900HX",
+        "ram_gb": 32,
+        "almacenamiento_gb": 1000,
+        "gpu": "RTX 4070"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.88
+    }
+  },
+  {
+    "texto_vectorizar": "Dell XPS 15 - Computador portátil premium para productividad, diseño y programación. Intel Core Ultra 7, RAM 16GB y SSD 1TB. Categoría: computadores. Marca: Dell.",
+    "payload": {
+      "id": "PROD-003",
+      "nombre": "Dell XPS 15",
+      "categoria": "computadores",
+      "marca": "Dell",
+      "precio": 6900000,
+      "precio_display": "$6.900.000",
+      "stock": 10,
+      "keywords": ["productividad", "programacion", "diseño", "ultrabook"],
+      "segmento": "premium",
+      "specs": {
+        "procesador": "Intel Core Ultra 7",
+        "ram_gb": 16,
+        "almacenamiento_gb": 1000
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.85
+    }
+  },
+  {
+    "texto_vectorizar": "Lenovo ThinkPad X1 Carbon - Laptop empresarial ultraliviana para trabajo remoto y productividad corporativa. Categoría: computadores. Marca: Lenovo.",
+    "payload": {
+      "id": "PROD-004",
+      "nombre": "ThinkPad X1 Carbon",
+      "categoria": "computadores",
+      "marca": "Lenovo",
+      "precio": 6400000,
+      "precio_display": "$6.400.000",
+      "stock": 15,
+      "keywords": ["empresa", "oficina", "trabajo remoto", "ejecutivo"],
+      "segmento": "premium",
+      "specs": {
+        "procesador": "Intel Core Ultra 7",
+        "ram_gb": 16,
+        "almacenamiento_gb": 512
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.84
+    }
+  },
+  {
+    "texto_vectorizar": "HP Victus 15 - Portátil gamer con AMD Ryzen 7 y RTX 4060. Excelente para videojuegos y edición multimedia. Categoría: computadores. Marca: HP.",
+    "payload": {
+      "id": "PROD-005",
+      "nombre": "HP Victus 15",
+      "categoria": "computadores",
+      "marca": "HP",
+      "precio": 4800000,
+      "precio_display": "$4.800.000",
+      "stock": 20,
+      "keywords": ["gaming", "rtx 4060", "videojuegos", "multimedia"],
+      "segmento": "gamer",
+      "specs": {
+        "procesador": "AMD Ryzen 7 8845HS",
+        "ram_gb": 16,
+        "almacenamiento_gb": 512
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.83
+    }
+  },
+  {
+    "texto_vectorizar": "iPhone 16 Pro Max - Smartphone premium con chip A18 Pro, cámara profesional y pantalla Super Retina XDR. Ideal para fotografía y productividad. Categoría: celulares. Marca: Apple.",
+    "payload": {
+      "id": "PROD-006",
+      "nombre": "iPhone 16 Pro Max",
+      "categoria": "celulares",
+      "marca": "Apple",
+      "precio": 7200000,
+      "precio_display": "$7.200.000",
+      "stock": 18,
+      "keywords": ["iphone", "fotografia", "ios", "video"],
+      "segmento": "premium",
+      "specs": {
+        "almacenamiento_gb": 256,
+        "camara_mp": 48
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.97
+    }
+  },
+  {
+    "texto_vectorizar": "Samsung Galaxy S25 Ultra - Celular Android de alta gama con cámara de 200MP y funciones avanzadas de inteligencia artificial. Categoría: celulares. Marca: Samsung.",
+    "payload": {
+      "id": "PROD-007",
+      "nombre": "Galaxy S25 Ultra",
+      "categoria": "celulares",
+      "marca": "Samsung",
+      "precio": 6800000,
+      "precio_display": "$6.800.000",
+      "stock": 25,
+      "keywords": ["android", "camara", "200mp", "ia"],
+      "segmento": "premium",
+      "specs": {
+        "almacenamiento_gb": 512,
+        "camara_mp": 200
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.95
+    }
+  },
+  {
+    "texto_vectorizar": "Google Pixel 10 Pro - Smartphone Android con fotografía computacional avanzada y experiencia Android pura. Categoría: celulares. Marca: Google.",
+    "payload": {
+      "id": "PROD-008",
+      "nombre": "Pixel 10 Pro",
+      "categoria": "celulares",
+      "marca": "Google",
+      "precio": 5200000,
+      "precio_display": "$5.200.000",
+      "stock": 14,
+      "keywords": ["pixel", "fotografia", "android puro"],
+      "segmento": "premium",
+      "specs": {
+        "almacenamiento_gb": 256,
+        "camara_mp": 50
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.82
+    }
+  },
+  {
+    "texto_vectorizar": "Xiaomi 15 Pro - Celular de alto rendimiento con pantalla AMOLED y carga rápida. Categoría: celulares. Marca: Xiaomi.",
+    "payload": {
+      "id": "PROD-009",
+      "nombre": "Xiaomi 15 Pro",
+      "categoria": "celulares",
+      "marca": "Xiaomi",
+      "precio": 3900000,
+      "precio_display": "$3.900.000",
+      "stock": 30,
+      "keywords": ["xiaomi", "gaming", "amoled", "carga rapida"],
+      "segmento": "alto",
+      "specs": {
+        "almacenamiento_gb": 256
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.87
+    }
+  },
+  {
+    "texto_vectorizar": "Motorola Edge 60 Pro - Smartphone equilibrado para productividad y entretenimiento con excelente batería. Categoría: celulares. Marca: Motorola.",
+    "payload": {
+      "id": "PROD-010",
+      "nombre": "Motorola Edge 60 Pro",
+      "categoria": "celulares",
+      "marca": "Motorola",
+      "precio": 2800000,
+      "precio_display": "$2.800.000",
+      "stock": 28,
+      "keywords": ["motorola", "bateria", "multimedia"],
+      "segmento": "medio",
+      "specs": {
+        "almacenamiento_gb": 256
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.79
+    }
+  },
+  {
+    "texto_vectorizar": "Samsung Neo QLED 65 pulgadas 4K - Televisor premium para cine en casa y videojuegos. Categoría: televisores. Marca: Samsung.",
+    "payload": {
+      "id": "PROD-011",
+      "nombre": "Neo QLED 65 4K",
+      "categoria": "televisores",
+      "marca": "Samsung",
+      "precio": 5800000,
+      "precio_display": "$5.800.000",
+      "stock": 10,
+      "keywords": ["smart tv", "4k", "cine", "gaming"],
+      "segmento": "premium",
+      "specs": {
+        "tamano_pulgadas": 65,
+        "resolucion": "4K"
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.91
+    }
+  },
+  {
+    "texto_vectorizar": "LG OLED C5 55 pulgadas - Televisor OLED con calidad de imagen excepcional para películas y videojuegos. Categoría: televisores. Marca: LG.",
+    "payload": {
+      "id": "PROD-012",
+      "nombre": "LG OLED C5 55",
+      "categoria": "televisores",
+      "marca": "LG",
+      "precio": 4900000,
+      "precio_display": "$4.900.000",
+      "stock": 12,
+      "keywords": ["oled", "peliculas", "gaming", "smart tv"],
+      "segmento": "premium",
+      "specs": {
+        "tamano_pulgadas": 55,
+        "resolucion": "4K"
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.93
+    }
+  },
+  {
+    "texto_vectorizar": "Sony Bravia 75 pulgadas 4K - Televisor premium para cine en casa con HDR avanzado. Categoría: televisores. Marca: Sony.",
+    "payload": {
+      "id": "PROD-013",
+      "nombre": "Sony Bravia 75 4K",
+      "categoria": "televisores",
+      "marca": "Sony",
+      "precio": 7200000,
+      "precio_display": "$7.200.000",
+      "stock": 6,
+      "keywords": ["sony", "hdr", "cine", "4k"],
+      "segmento": "premium",
+      "specs": {
+        "tamano_pulgadas": 75,
+        "resolucion": "4K"
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.88
+    }
+  },
+  {
+    "texto_vectorizar": "TCL QLED 55 pulgadas - Smart TV con excelente relación calidad precio para entretenimiento familiar. Categoría: televisores. Marca: TCL.",
+    "payload": {
+      "id": "PROD-014",
+      "nombre": "TCL QLED 55",
+      "categoria": "televisores",
+      "marca": "TCL",
+      "precio": 2200000,
+      "precio_display": "$2.200.000",
+      "stock": 20,
+      "keywords": ["smart tv", "economico", "qled"],
+      "segmento": "medio",
+      "specs": {
+        "tamano_pulgadas": 55,
+        "resolucion": "4K"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.8
+    }
+  },
+  {
+    "texto_vectorizar": "Hisense U7 65 pulgadas - Smart TV orientado a gaming y deportes con alta fluidez de imagen. Categoría: televisores. Marca: Hisense.",
+    "payload": {
+      "id": "PROD-015",
+      "nombre": "Hisense U7 65",
+      "categoria": "televisores",
+      "marca": "Hisense",
+      "precio": 3300000,
+      "precio_display": "$3.300.000",
+      "stock": 14,
+      "keywords": ["gaming", "deportes", "smart tv"],
+      "segmento": "alto",
+      "specs": {
+        "tamano_pulgadas": 65,
+        "resolucion": "4K"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.78
+    }
+  },
+  {
+    "texto_vectorizar": "AirPods Pro 2 - Audífonos inalámbricos con cancelación activa de ruido para llamadas y música. Categoría: accesorios. Marca: Apple.",
+    "payload": {
+      "id": "PROD-016",
+      "nombre": "AirPods Pro 2",
+      "categoria": "accesorios",
+      "marca": "Apple",
+      "precio": 1200000,
+      "precio_display": "$1.200.000",
+      "stock": 35,
+      "keywords": ["audifonos", "bluetooth", "cancelacion ruido"],
+      "segmento": "premium",
+      "specs": {
+        "tipo": "audifonos"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.96
+    }
+  },
+  {
+    "texto_vectorizar": "Logitech MX Master 3S - Mouse ergonómico premium para productividad, diseño y programación. Categoría: accesorios. Marca: Logitech.",
+    "payload": {
+      "id": "PROD-017",
+      "nombre": "MX Master 3S",
+      "categoria": "accesorios",
+      "marca": "Logitech",
+      "precio": 520000,
+      "precio_display": "$520.000",
+      "stock": 40,
+      "keywords": ["mouse", "ergonomico", "productividad"],
+      "segmento": "premium",
+      "specs": {
+        "tipo": "mouse"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.89
+    }
+  },
+  {
+    "texto_vectorizar": "Logitech MX Keys S - Teclado inalámbrico para productividad y trabajo profesional. Categoría: accesorios. Marca: Logitech.",
+    "payload": {
+      "id": "PROD-018",
+      "nombre": "MX Keys S",
+      "categoria": "accesorios",
+      "marca": "Logitech",
+      "precio": 650000,
+      "precio_display": "$650.000",
+      "stock": 25,
+      "keywords": ["teclado", "bluetooth", "productividad"],
+      "segmento": "premium",
+      "specs": {
+        "tipo": "teclado"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.87
+    }
+  },
+  {
+    "texto_vectorizar": "Samsung T9 SSD Externo 2TB - Unidad portátil de alta velocidad para respaldo y edición de video. Categoría: accesorios. Marca: Samsung.",
+    "payload": {
+      "id": "PROD-019",
+      "nombre": "Samsung T9 SSD 2TB",
+      "categoria": "accesorios",
+      "marca": "Samsung",
+      "precio": 850000,
+      "precio_display": "$850.000",
+      "stock": 22,
+      "keywords": ["ssd", "almacenamiento", "backup"],
+      "segmento": "alto",
+      "specs": {
+        "tipo": "ssd_externo",
+        "capacidad_gb": 2000
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.84
+    }
+  },
+  {
+    "texto_vectorizar": "Anker PowerCore 20000 - Batería externa portátil de alta capacidad para celulares y tablets. Categoría: accesorios. Marca: Anker.",
+    "payload": {
+      "id": "PROD-020",
+      "nombre": "Anker PowerCore 20000",
+      "categoria": "accesorios",
+      "marca": "Anker",
+      "precio": 250000,
+      "precio_display": "$250.000",
+      "stock": 60,
+      "keywords": ["powerbank", "bateria externa", "carga"],
+      "segmento": "economico",
+      "specs": {
+        "tipo": "powerbank",
+        "capacidad_mah": 20000
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.81
+    }
+  },
+  {
+    "texto_vectorizar": "Acer Nitro V 16 - Laptop gamer con procesador AMD Ryzen 7, tarjeta gráfica RTX 4060, pantalla de 16 pulgadas y alto rendimiento para videojuegos, streaming y edición multimedia. Categoría: computadores. Marca: Acer.",
+    "payload": {
+      "id": "PROD-021",
+      "nombre": "Acer Nitro V 16",
+      "categoria": "computadores",
+      "marca": "Acer",
+      "precio": 4300000,
+      "precio_display": "$4.300.000",
+      "stock": 16,
+      "keywords": ["gaming", "rtx 4060", "streaming", "videojuegos", "portatil"],
+      "segmento": "gamer",
+      "specs": {
+        "procesador": "AMD Ryzen 7 8845HS",
+        "ram_gb": 16,
+        "almacenamiento_gb": 512,
+        "gpu": "RTX 4060",
+        "pantalla_pulgadas": 16
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.86
+    }
+  },
+  {
+    "texto_vectorizar": "Samsung Galaxy A56 5G - Smartphone de gama media con excelente batería, pantalla AMOLED y cámara de alta resolución. Ideal para redes sociales, fotografía casual y productividad diaria. Categoría: celulares. Marca: Samsung.",
+    "payload": {
+      "id": "PROD-022",
+      "nombre": "Galaxy A56 5G",
+      "categoria": "celulares",
+      "marca": "Samsung",
+      "precio": 1900000,
+      "precio_display": "$1.900.000",
+      "stock": 45,
+      "keywords": ["android", "gama media", "bateria", "redes sociales", "camara"],
+      "segmento": "medio",
+      "specs": {
+        "almacenamiento_gb": 256,
+        "camara_mp": 50,
+        "pantalla_pulgadas": 6.7,
+        "conectividad": "5G"
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.89
+    }
+  },
+  {
+    "texto_vectorizar": "LG QNED 75 pulgadas 4K - Smart TV de gran formato con tecnología QNED, colores vibrantes y excelente experiencia para películas, deportes y videojuegos. Categoría: televisores. Marca: LG.",
+    "payload": {
+      "id": "PROD-023",
+      "nombre": "LG QNED 75 4K",
+      "categoria": "televisores",
+      "marca": "LG",
+      "precio": 6200000,
+      "precio_display": "$6.200.000",
+      "stock": 9,
+      "keywords": ["smart tv", "4k", "cine", "deportes", "gaming", "qned"],
+      "segmento": "premium",
+      "specs": {
+        "tamano_pulgadas": 75,
+        "resolucion": "4K",
+        "smart_tv": true,
+        "panel": "QNED"
+      },
+      "garantia_meses": 24,
+      "score_popularidad": 0.87
+    }
+  },
+  {
+    "texto_vectorizar": "HyperX Cloud III Wireless - Audífonos gamer inalámbricos con sonido envolvente, micrófono de alta calidad y gran autonomía. Ideales para videojuegos competitivos y comunicación en línea. Categoría: accesorios. Marca: HyperX.",
+    "payload": {
+      "id": "PROD-024",
+      "nombre": "HyperX Cloud III Wireless",
+      "categoria": "accesorios",
+      "marca": "HyperX",
+      "precio": 650000,
+      "precio_display": "$650.000",
+      "stock": 30,
+      "keywords": ["audifonos", "gaming", "microfono", "inalambrico", "esports"],
+      "segmento": "gamer",
+      "specs": {
+        "tipo": "audifonos_gamer",
+        "conexion": "Wireless",
+        "microfono": true
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.85
+    }
+  },
+  {
+    "texto_vectorizar": "Apple Watch Series 11 - Reloj inteligente con monitoreo de actividad física, notificaciones, seguimiento de salud y excelente integración con dispositivos Apple. Categoría: accesorios. Marca: Apple.",
+    "payload": {
+      "id": "PROD-025",
+      "nombre": "Apple Watch Series 11",
+      "categoria": "accesorios",
+      "marca": "Apple",
+      "precio": 2400000,
+      "precio_display": "$2.400.000",
+      "stock": 22,
+      "keywords": ["smartwatch", "salud", "fitness", "apple", "reloj inteligente"],
+      "segmento": "premium",
+      "specs": {
+        "tipo": "smartwatch",
+        "gps": true,
+        "resistencia_agua": true
+      },
+      "garantia_meses": 12,
+      "score_popularidad": 0.93
+    }
+  }
+]
