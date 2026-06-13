@@ -17,7 +17,7 @@ def validate_id_number(value: str, user_repo: UserRepository, skip_uniqueness: b
     if not re.fullmatch(r"\d{4,11}", cleaned):
         return "La cédula debe tener entre 4 y 11 dígitos numéricos."
 
-    if not skip_uniqueness and user_repo.find_by_cedula(cleaned):
+    if not skip_uniqueness and user_repo.find_by_id_number(cleaned):
         return "Esta cédula ya está registrada en el sistema."
 
     return None

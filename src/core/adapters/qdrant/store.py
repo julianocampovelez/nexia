@@ -54,7 +54,7 @@ class ProductKnowledgeStore:
         products_data = self._load_products()
         self._recreate_collection()
 
-        texts = [item["texto_vectorizar"] for item in products_data]
+        texts = [item["text_to_vectorize"] for item in products_data]
         vectors = self._get_embeddings().embed_documents(texts)
 
         points = [
@@ -137,35 +137,35 @@ class ProductKnowledgeStore:
         """Builds a Qdrant Filter from a dict of conditions."""
         conditions: list = []
 
-        if categoria := filters.get("categoria"):
+        if category := filters.get("category"):
             conditions.append(
                 models.FieldCondition(
-                    key="categoria",
-                    match=models.MatchValue(value=categoria.lower()),
+                    key="category",
+                    match=models.MatchValue(value=category.lower()),
                 )
             )
 
-        if marca := filters.get("marca"):
+        if brand := filters.get("brand"):
             conditions.append(
                 models.FieldCondition(
-                    key="marca",
-                    match=models.MatchValue(value=marca),
+                    key="brand",
+                    match=models.MatchValue(value=brand),
                 )
             )
 
-        if precio_min := filters.get("precio_min"):
+        if (price_min := filters.get("price_min")) is not None and price_min > 0:
             conditions.append(
                 models.FieldCondition(
-                    key="precio",
-                    range=models.Range(gte=precio_min),
+                    key="price",
+                    range=models.Range(gte=price_min),
                 )
             )
 
-        if precio_max := filters.get("precio_max"):
+        if (price_max := filters.get("price_max")) is not None and price_max > 0:
             conditions.append(
                 models.FieldCondition(
-                    key="precio",
-                    range=models.Range(lte=precio_max),
+                    key="price",
+                    range=models.Range(lte=price_max),
                 )
             )
 

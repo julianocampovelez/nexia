@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ESC-C8F5FE89",
+    "ticket_number": "ESC-0001",
+    "customer_id": "cli_001",
+    "customer_name": "Carlos Gómez",
+    "phone": "3101234567",
+    "reason": "Solicita hablar con un asesor humano.",
+    "conversation_summary": "El cliente ha registrado un ticket de garantía para su televisor Samsung Neo QLED 65 4K y desea hablar con un asesor.",
+    "status": "pending",
+    "created_at": "2026-06-13T07:53:11.709927+00:00"
+  },
+  {
+    "id": "ESC-D0C00C90",
+    "ticket_number": "ESC-0002",
+    "customer_id": "cli_001",
+    "customer_name": "Carlos Gómez",
+    "phone": "3101234567",
+    "reason": "Escalación automática: límite de intentos alcanzado",
+    "conversation_summary": "El asistente virtual agotó las herramientas disponibles sin resolver la consulta del cliente.",
+    "status": "pending",
+    "created_at": "2026-06-13T08:04:25.493220+00:00"
+  },
+  {
+    "id": "ESC-F057DE69",
+    "ticket_number": "ESC-0003",
+    "customer_id": "cli_001",
+    "customer_name": "Carlos Gómez",
+    "phone": "3101234567",
+    "reason": "Solicita hablar con un asesor humano.",
+    "conversation_summary": "El cliente tiene un problema con su televisor Samsung Neo QLED 65 4K y ha registrado un ticket de garantía. Ahora desea hablar con un asesor para más asistencia.",
+    "status": "pending",
+    "created_at": "2026-06-13T08:12:31.095286+00:00"
+  }
+]

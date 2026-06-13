@@ -1,5 +1,58 @@
 [
-  {"id": "cli_001", "nombre": "Carlos Gómez", "correo": "carlos.gomez@email.com", "cedula": "1001234567", "telefono": "3101234567"},
-  {"id": "cli_002", "nombre": "María López", "correo": "maria.lopez@email.com", "cedula": "1009876543", "telefono": "3209876543"},
-  {"id": "cli_003", "nombre": "Andrés Ruiz", "correo": "andres.ruiz@email.com", "cedula": "1005556789", "telefono": "3155556789"}
+  {
+    "id": "cli_001",
+    "name": "Carlos Gómez",
+    "email": "carlos.gomez@email.com",
+    "id_number": "1001234567",
+    "phone": "3101234567"
+  },
+  {
+    "id": "cli_002",
+    "name": "María López",
+    "email": "maria.lopez@email.com",
+    "id_number": "1009876543",
+    "phone": "3209876543"
+  },
+  {
+    "id": "cli_003",
+    "name": "Andrés Ruiz",
+    "email": "andres.ruiz@email.com",
+    "id_number": "1005556789",
+    "phone": "3155556789"
+  },
+  {
+    "id": "cli_8e1fc8",
+    "name": "Julian Ocampo",
+    "email": "j@j.com",
+    "id_number": "12345",
+    "phone": "3445667890"
+  },
+  {
+    "id": "cli_100",
+    "name": "Test User",
+    "email": "test@example.com",
+    "id_number": "5555555555",
+    "phone": "3001234567"
+  },
+  {
+    "id": "cli_100",
+    "name": "Test User",
+    "email": "test@example.com",
+    "id_number": "5555555555",
+    "phone": "3001234567"
+  },
+  {
+    "id": "cli_100",
+    "name": "Test User",
+    "email": "test@example.com",
+    "id_number": "5555555555",
+    "phone": "3001234567"
+  },
+  {
+    "id": "cli_100",
+    "name": "Test User",
+    "email": "test@example.com",
+    "id_number": "5555555555",
+    "phone": "3001234567"
+  }
 ]

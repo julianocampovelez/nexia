@@ -1,6 +1,6 @@
-"""Configuración específica del módulo Qdrant.
+"""Qdrant module configuration.
 
-Variables de entorno con prefijo QDRANT_.
+Environment variables with prefix QDRANT_.
 """
 
 from pathlib import Path
@@ -12,7 +12,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class QdrantEmbeddingsSettings(BaseModel):
-    """Configuración del modelo de embeddings."""
+    """Embeddings model configuration."""
 
     model_name: str = "all-MiniLM-L6-v2"
     vector_size: int = 384
@@ -23,7 +23,7 @@ class QdrantEmbeddingsSettings(BaseModel):
 
 
 class QdrantSettings(BaseSettings):
-    """Configuración de conexión y colección Qdrant."""
+    """Qdrant connection and collection configuration."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),

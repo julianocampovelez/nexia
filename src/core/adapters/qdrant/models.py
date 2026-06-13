@@ -11,17 +11,17 @@ class Product(BaseModel):
     model_config = ConfigDict(frozen=True)
 
     id: str
-    nombre: str
-    categoria: str
-    marca: str
-    precio: int
-    precio_display: str
+    name: str
+    category: str
+    brand: str
+    price: int
+    price_display: str
     stock: int
     keywords: list[str] = Field(default_factory=list)
-    segmento: str = ""
+    segment: str = ""
     specs: dict = Field(default_factory=dict)
-    garantia_meses: int = 12
-    score_popularidad: float = 0.0
+    warranty_months: int = 12
+    popularity_score: float = 0.0
 
 
 class ProductSearchResult(BaseModel):

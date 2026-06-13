@@ -13,9 +13,8 @@ logger = get_logger(__name__)
 
 
 def configure_langsmith() -> None:
-    """Habilite LangSmith cuando existan credenciales; de lo contrario, mantenga la ejecución local intacta."""
+    "Enable LangSmith when credentials exist; otherwise, leave local execution intact."    
     langsmith = settings.langsmith
-
     enabled = bool(langsmith.tracing and langsmith.api_key)
     tracing_value = "true" if enabled else "false"
 

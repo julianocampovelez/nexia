@@ -1,4 +1,4 @@
-"""Creación y configuración de la aplicación FastAPI."""
+"""FastAPI application creation and configuration."""
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
@@ -8,15 +8,15 @@ from src.api.bootstrap.router import api_router
 from src.core.config import settings
 from src.core.logging import setup_logging
 
-# Inicializar logging al importar el módulo
+# Initialize logging on module import
 setup_logging()
 
 
 def create_app() -> FastAPI:
-    """Crea y configura la instancia de FastAPI."""
+    """Creates and configures the FastAPI instance."""
     app = FastAPI(
         title="Nexia API",
-        description="API del asistente inteligente de compras Nexia",
+        description="Nexia intelligent shopping assistant API",
         version=settings.api.version,
         debug=settings.debug,
         lifespan=lifespan,

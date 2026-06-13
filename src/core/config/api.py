@@ -1,6 +1,6 @@
-"""Configuración específica del módulo API (FastAPI).
+"""API module configuration (FastAPI).
 
-Variables de entorno con prefijo API_.
+Environment variables with prefix API_.
 """
 
 from functools import lru_cache
@@ -12,7 +12,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class ApiSettings(BaseSettings):
-    """Configuración del servidor FastAPI."""
+    """FastAPI server configuration."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),
@@ -29,5 +29,5 @@ class ApiSettings(BaseSettings):
 
 @lru_cache
 def get_api_settings() -> ApiSettings:
-    """Retorna la instancia cacheada de configuración de la API."""
+    """Returns the cached API configuration instance."""
     return ApiSettings()

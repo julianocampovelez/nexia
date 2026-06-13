@@ -1,7 +1,7 @@
-"""Servicio del módulo chat.
+"""Chat module service.
 
-Contiene la lógica de negocio para procesar mensajes y generar respuestas
-invocando el grafo del agente LangGraph a través del AgentRuntime.
+Contains the business logic to process messages and generate responses
+by invoking the LangGraph agent graph through the AgentRuntime.
 """
 
 import uuid
@@ -17,23 +17,23 @@ logger = get_logger(__name__)
 
 
 class ChatService:
-    """Servicio que gestiona la lógica de conversación mediante el agente."""
+    """Service that manages conversation logic through the agent."""
 
     async def process_message(
         self, runtime: AgentRuntime, chat_id: str, message: MessageRequest
     ) -> MessageResponse:
-        """Procesa un mensaje del usuario invocando el grafo del agente.
+        """Processes a user message by invoking the agent graph.
 
         Args:
-            runtime: AgentRuntime inicializado con checkpointer.
-            chat_id: Identificador de la conversación (UUID), usado como thread_id.
-            message: Mensaje enviado por el usuario.
+            runtime: AgentRuntime initialized with checkpointer.
+            chat_id: Conversation identifier (UUID), used as thread_id.
+            message: Message sent by the user.
 
         Returns:
-            MessageResponse con la respuesta del agente.
+            MessageResponse with the agent's response.
         """
         try:
-            logger.debug("Invocando grafo para chat_id=%s", chat_id)
+            logger.debug("Invoking graph for chat_id=%s", chat_id)
 
             result = await runtime.ainvoke(
                 {"messages": [HumanMessage(content=message.content)]},
@@ -44,10 +44,10 @@ class ChatService:
             last_message = result["messages"][-1]
             agent_content = last_message.content
 
-            logger.debug("Respuesta del agente obtenida para chat_id=%s", chat_id)
+            logger.debug("Agent response obtained for chat_id=%s", chat_id)
 
         except Exception:
-            logger.exception("Error procesando mensaje para chat_id=%s", chat_id)
+            logger.exception("Error processing message for chat_id=%s", chat_id)
             agent_content = (
                 "Lo siento, ocurrió un error procesando tu mensaje. "
                 "Por favor intenta de nuevo."

@@ -39,3 +39,4 @@ class AgentState(TypedDict, total=False):
     turn_count: int
     pending_user_data: PendingUserData
     summary: str
+    _tool_iterations: int

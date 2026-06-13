@@ -1,6 +1,6 @@
-"""Configuración específica del módulo LLM.
+"""LLM module configuration.
 
-Variables de entorno con prefijo LLM_.
+Environment variables with prefix LLM_.
 """
 
 from pathlib import Path
@@ -11,7 +11,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class LlmSettings(BaseSettings):
-    """Configuración del proveedor de modelos de lenguaje."""
+    """Language model provider configuration."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),

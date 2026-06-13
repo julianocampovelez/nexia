@@ -1,4 +1,4 @@
-"""Punto de entrada de la aplicación."""
+"""Application entry point."""
 
 from src.api.bootstrap.app import create_app
 

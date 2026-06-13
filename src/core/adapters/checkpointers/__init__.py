@@ -1,6 +1,6 @@
 """Checkpointers package — LangGraph state persistence adapters.
 
-Uso:
+Usage:
     from src.core.adapters.checkpointers import get_async_checkpointer, close_async_checkpointer
 """
 

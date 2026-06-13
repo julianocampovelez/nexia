@@ -8,8 +8,9 @@ from __future__ import annotations
 from langgraph.graph import END, StateGraph
 
 from src.agents.nodes.customer_assistant import customer_assistant_node
-from src.agents.nodes.orchestrator import orchestrator_node, route_from_orchestrator
+from src.agents.nodes.orchestrator import orchestrator_node
 from src.agents.nodes.user_resolver import user_resolver_node
+from src.agents.routes import route_from_orchestrator
 from src.agents.runtime import AgentRuntime
 from src.agents.state import AgentState
 from src.core.adapters.checkpointers import close_async_checkpointer, get_async_checkpointer
@@ -23,7 +24,6 @@ def make_graph() -> StateGraph:
     - Conditional routing from orchestrator:
       - "user_resolver": if pending data or no user_context
       - "customer_assistant": if user is identified
-      - END: if turn limit exceeded
     - Both user_resolver and customer_assistant terminate to END after execution
 
     Returns:
@@ -44,7 +44,6 @@ def make_graph() -> StateGraph:
         {
             "user_resolver": "user_resolver",
             "customer_assistant": "customer_assistant",
-            END: END,
         },
     )
 

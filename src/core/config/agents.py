@@ -1,6 +1,6 @@
-"""Configuración específica del módulo de agentes.
+"""Agent module configuration.
 
-Variables de entorno con prefijo AGENTS_.
+Environment variables with prefix AGENTS_.
 """
 
 from pathlib import Path
@@ -11,7 +11,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class AgentsSettings(BaseSettings):
-    """Configuración de infraestructura para los agentes."""
+    """Infrastructure configuration for agents."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),

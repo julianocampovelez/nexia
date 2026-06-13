@@ -4,6 +4,7 @@ import uuid as _uuid
 
 from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 
+from src.agents.config import get_node_config
 from src.agents.llm.config import get_llm
 from src.agents.nodes.user_resolver.prompts import EXTRACTION_PROMPT
 from src.agents.nodes.user_resolver.schemas import ExtractedUserData
@@ -48,7 +49,7 @@ async def user_resolver_node(state: AgentState) -> dict:
 
     # 1. Extract fields from last message using LLM with structured output
     last_message = messages[-1].content if messages else ""
-    llm = get_llm()
+    llm = get_llm(get_node_config("user_resolver"))
     structured_llm = llm.with_structured_output(ExtractedUserData)
 
     extracted: ExtractedUserData = await structured_llm.ainvoke([
@@ -81,7 +82,7 @@ async def user_resolver_node(state: AgentState) -> dict:
     # 2. IDENTIFICATION: If id_number extracted or already in pending, try lookup FIRST
     id_number = new_fields.get("id_number") or pending.get("id_number")
     if id_number and not _is_registration_mode(pending):
-        found_user = user_repo.find_by_cedula(id_number)
+        found_user = user_repo.find_by_id_number(id_number)
         if found_user:
             user_context = {**found_user, "customer_id": found_user["id"]}
             return {
@@ -90,7 +91,7 @@ async def user_resolver_node(state: AgentState) -> dict:
                 "messages": [
                     AIMessage(
                         content=(
-                            f"¡Hola, {found_user['nombre']}! "
+                            f"¡Hola, {found_user['name']}! "
                             "Qué alegría tenerte de vuelta en Nexia.\n\n"
                             "Tu información ha sido validada correctamente y ya estoy listo para ayudarte.\n\n"
                             "Puedo acompañarte a encontrar el producto ideal, consultar tus pedidos, "
@@ -144,7 +145,7 @@ async def user_resolver_node(state: AgentState) -> dict:
     # 5. If all 4 fields complete, validate cedula uniqueness one more time then create user
     if REQUIRED_FIELDS.issubset(pending.keys()):
         # Final uniqueness check — another session could have registered this cedula
-        if user_repo.find_by_cedula(pending["id_number"]):
+        if user_repo.find_by_id_number(pending["id_number"]):
             # Cedula was registered in the meantime — clear it and ask for a different one
             del pending["id_number"]
             return {
@@ -161,10 +162,10 @@ async def user_resolver_node(state: AgentState) -> dict:
 
         new_user_data = {
             "id": f"cli_{_uuid.uuid4().hex[:6]}",
-            "nombre": pending["name"],
-            "correo": pending["email"],
-            "cedula": pending["id_number"],
-            "telefono": pending["phone"],
+            "name": pending["name"],
+            "email": pending["email"],
+            "id_number": pending["id_number"],
+            "phone": pending["phone"],
         }
         new_user = user_repo.create_user(new_user_data)
         user_context = {**new_user, "customer_id": new_user["id"]}
@@ -174,7 +175,7 @@ async def user_resolver_node(state: AgentState) -> dict:
             "messages": [
                 AIMessage(
                     content=(
-                        f"¡Registro exitoso! Bienvenido/a {new_user['nombre']}.\n\n"
+                        f"¡Registro exitoso! Bienvenido/a {new_user['name']}.\n\n"
                         "Ya estás registrado en Nexia. ¿En qué puedo ayudarte?"
                     )
                 )

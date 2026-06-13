@@ -1,11 +1,11 @@
-"""Configuración global del proyecto Nexia.
+"""Global project configuration for Nexia.
 
-Uso:
+Usage:
     from src.core.config import settings
 
-    settings.environment    # variable global
-    settings.api.host       # variable de API
-    settings.api.port       # variable de API
+    settings.environment    # global variable
+    settings.api.host       # API variable
+    settings.api.port       # API variable
 """
 
 from functools import lru_cache
@@ -23,7 +23,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class Settings(BaseSettings):
-    """Configuración global que agrupa todos los módulos."""
+    """Global configuration that groups all module settings."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),
@@ -43,7 +43,7 @@ class Settings(BaseSettings):
 
 @lru_cache
 def get_settings() -> Settings:
-    """Retorna la instancia cacheada de configuración."""
+    """Returns the cached configuration instance."""
     return Settings()
 
 

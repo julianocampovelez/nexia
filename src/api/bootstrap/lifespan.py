@@ -15,38 +15,39 @@ logger = get_logger(__name__)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Gestiona el ciclo de vida de la aplicación.
+    """Manages the application lifecycle.
 
     Startup:
-        - Inicializa el Qdrant product knowledge store.
-        - Inicializa el AgentRuntime (grafo + checkpointer).
-        - Almacena el runtime en app.state para inyección de dependencias.
+        - Configures LangSmith tracing.
+        - Initializes the Qdrant product knowledge store.
+        - Initializes the AgentRuntime (graph + checkpointer).
+        - Stores the runtime in app.state for dependency injection.
 
     Shutdown:
-        - Cierra el runtime y libera recursos (checkpointer SQLite).
-        - Cierra el Qdrant store.
+        - Closes the runtime and releases resources (SQLite checkpointer).
+        - Closes the Qdrant store.
     """
     logger.info(
-        "Nexia API inicializando (env=%s, debug=%s)",
+        "Nexia API starting (env=%s, debug=%s)",
         settings.environment,
         settings.debug,
     )
 
-    # Startup: configurar LangSmith tracing
+    # Startup: configure LangSmith tracing
     configure_langsmith()
 
-    # Startup: inicializar Qdrant knowledge store
+    # Startup: initialize Qdrant knowledge store
     initialize_qdrant_store(require_existing=False)
 
-    # Startup: crear el runtime del orquestador
+    # Startup: create orchestrator runtime
     orchestrator_runtime = await create_runtime()
     app.state.orchestrator_runtime = orchestrator_runtime
 
-    logger.info("Nexia API lista — runtime y knowledge store inicializados")
+    logger.info("Nexia API ready — runtime and knowledge store initialized")
 
     yield
 
-    # Shutdown: cerrar recursos
+    # Shutdown: release resources
     await orchestrator_runtime.close()
     close_qdrant_store()
-    logger.info("Nexia API cerrada — recursos liberados")
+    logger.info("Nexia API stopped — resources released")

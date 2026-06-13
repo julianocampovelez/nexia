@@ -1,20 +1,20 @@
-"""Schemas del nodo User Resolver.
+"""User Resolver node schemas.
 
-Define la estructura de datos extraída por el LLM durante el proceso
-de identificación/registro de usuarios.
+Defines the data structure extracted by the LLM during the
+user identification/registration process.
 """
 
 from pydantic import BaseModel, Field
 
 
 class ExtractedUserData(BaseModel):
-    """Datos de registro extraídos del mensaje del usuario.
+    """Registration data extracted from the user message.
 
-    Solo se incluyen los campos que el usuario proporcionó explícitamente.
-    Los campos no mencionados quedan como None.
+    Only fields explicitly provided by the user are included.
+    Fields not mentioned remain as None.
     """
 
-    nombre: str | None = Field(default=None, description="Nombre completo del usuario")
-    correo: str | None = Field(default=None, description="Correo electrónico")
-    cedula: str | None = Field(default=None, description="Número de cédula")
-    telefono: str | None = Field(default=None, description="Número de teléfono")
+    nombre: str | None = Field(default=None, description="User full name")
+    correo: str | None = Field(default=None, description="Email address")
+    cedula: str | None = Field(default=None, description="ID number (cédula)")
+    telefono: str | None = Field(default=None, description="Phone number")

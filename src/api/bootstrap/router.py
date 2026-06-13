@@ -1,4 +1,4 @@
-"""Router principal que registra todos los módulos."""
+"""Main router that registers all API modules."""
 
 from fastapi import APIRouter
 

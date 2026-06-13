@@ -1,6 +1,6 @@
-"""Configuración específica de LangSmith/LangChain tracing.
+"""LangSmith/LangChain tracing configuration.
 
-Variables de entorno con prefijo LANGSMITH_.
+Environment variables with prefix LANGSMITH_.
 """
 
 from pathlib import Path
@@ -12,7 +12,7 @@ ENV_FILE = Path(__file__).resolve().parents[3] / ".env"
 
 
 class LangSmithSettings(BaseSettings):
-    """Configuración de LangSmith para observabilidad del agente."""
+    """LangSmith configuration for agent observability."""
 
     model_config = SettingsConfigDict(
         env_file=str(ENV_FILE),
