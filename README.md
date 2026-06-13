@@ -47,6 +47,37 @@ El orquestador evalúa en cada turno si el usuario ya está identificado para en
 
 ---
 
+## Telemetría y Observabilidad con LangSmith
+
+<p align="center">
+  <img src="docs/telemetria.png" alt="Dashboard de LangSmith" width="700"/>
+</p>
+
+Nexia integra **LangSmith** como plataforma de observabilidad para el agente. Esto permite tener visibilidad completa sobre cada ejecución del grafo en producción y desarrollo.
+
+### Ventajas de la integración
+
+- **Trazas completas**: cada invocación del agente se registra como un trace con todos los pasos (nodos ejecutados, tools llamadas, respuestas del LLM), permitiendo entender exactamente qué pasó en cada conversación.
+- **Depuración rápida**: cuando algo falla o el agente da una respuesta inesperada, se puede inspeccionar el trace completo para ver qué datos recibió, qué decisión tomó y dónde falló.
+- **Métricas de latencia y costo**: se monitorea el tiempo de respuesta de cada nodo y el consumo de tokens por invocación, facilitando la optimización de costos.
+- **Evaluación de calidad**: permite comparar versiones de prompts y configuraciones de modelos para medir mejoras objetivas en la calidad de las respuestas.
+- **Historial de ejecuciones**: todas las conversaciones quedan registradas con sus inputs y outputs, útil para auditoría y mejora continua.
+
+### Configuración
+
+La telemetría se activa automáticamente al arrancar la API si las variables de entorno `LANGSMITH_API_KEY` y `LANGSMITH_TRACING=true` están configuradas en el `.env`. El módulo `src/core/observability/tracing.py` se encarga de establecer las variables necesarias al inicio del lifespan.
+
+```env
+LANGSMITH_API_KEY=tu-api-key
+LANGSMITH_TRACING=true
+LANGSMITH_PROJECT=NEXIA
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+```
+
+Si las credenciales no están presentes, la aplicación funciona normalmente sin telemetría.
+
+---
+
 ## Stack tecnológico
 
 | Capa | Tecnologías |
