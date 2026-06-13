@@ -1,7 +1,7 @@
-"""Database module for mock data repositories.
+"""Database package — mock data repositories."""
 
-This package contains mock data stores and repository classes used
-for user verification and registration during development. It provides
-an in-memory JSON-based user database (users.json) and CRUD operations
-via the UserRepository class.
-"""
+from src.core.db.orders import OrderRepository
+from src.core.db.purchases import PurchaseRepository
+from src.core.db.users import UserRepository
+
+__all__ = ["OrderRepository", "PurchaseRepository", "UserRepository"]

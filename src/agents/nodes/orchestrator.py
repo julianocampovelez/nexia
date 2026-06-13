@@ -19,7 +19,7 @@ def route_from_orchestrator(state: AgentState) -> str:
     Routing logic:
     - turn_count > MAX_TURNS → END (conversation limit reached)
     - pending_user_data exists → "user_resolver" (continue registration)
-    - user_context exists → "conversator" (user is identified)
+    - user_context exists → "customer_assistant" (user is identified)
     - otherwise → "user_resolver" (start identification)
     """
     if state.get("turn_count", 0) > MAX_TURNS:
@@ -27,5 +27,5 @@ def route_from_orchestrator(state: AgentState) -> str:
     if state.get("pending_user_data"):
         return "user_resolver"
     if state.get("user_context"):
-        return "conversator"
+        return "customer_assistant"
     return "user_resolver"

@@ -15,6 +15,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from src.core.config.agents import AgentsSettings
 from src.core.config.api import ApiSettings
+from src.core.config.langsmith import LangSmithSettings
 from src.core.config.llm import LlmSettings
 from src.core.config.qdrant import QdrantSettings
 
@@ -37,6 +38,7 @@ class Settings(BaseSettings):
     llm: LlmSettings = LlmSettings()
     agents: AgentsSettings = AgentsSettings()
     qdrant: QdrantSettings = QdrantSettings()
+    langsmith: LangSmithSettings = LangSmithSettings()
 
 
 @lru_cache

@@ -1,4 +1,5 @@
 import type { FC } from 'react';
+import Markdown from 'react-markdown';
 import { cn } from '@/shared/lib/cn';
 import type { ChatMessage } from '../types';
 
@@ -24,7 +25,13 @@ export const ChatBubble: FC<ChatBubbleProps> = ({ message }) => {
             : 'bg-ink text-on-primary rounded-[20px] rounded-tr-[4px]'
         )}
       >
-        <p className="m-0">{message.content}</p>
+        {isAgent ? (
+          <div className="m-0 prose prose-sm max-w-none prose-p:my-1 prose-ul:my-1 prose-ol:my-1 prose-li:my-0.5 prose-strong:text-inherit">
+            <Markdown>{message.content.replace(/\\n/g, '\n')}</Markdown>
+          </div>
+        ) : (
+          <p className="m-0">{message.content}</p>
+        )}
         <span
           className={cn(
             'block mt-1 text-[12px] leading-[1.5]',

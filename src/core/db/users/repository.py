@@ -8,7 +8,7 @@ class UserRepository:
     """CRUD operations on mock user data loaded from users.json."""
 
     def __init__(self) -> None:
-        json_path = Path(__file__).parent / "users.json"
+        json_path = Path(__file__).parent / "data.json"
         with json_path.open(encoding="utf-8") as f:
             self._users: list[dict] = json.load(f)
 

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ord_001",
+    "numero_pedido": "NX-2026-0001",
+    "customer_id": "cli_001",
+    "estado": "en_ruta",
+    "fecha_creacion": "2026-06-01T10:00:00",
+    "fecha_estimada_entrega": "2026-06-15T18:00:00",
+    "direccion_entrega": "Cra 45 #10-20 Medellín",
+    "total": 8400000,
+    "items": [
+      {
+        "producto_id": "PROD-006",
+        "nombre": "iPhone 16 Pro Max",
+        "categoria": "celulares",
+        "marca": "Apple",
+        "cantidad": 1,
+        "precio_unitario": 7200000,
+        "subtotal": 7200000
+      },
+      {
+        "producto_id": "PROD-016",
+        "nombre": "AirPods Pro 2",
+        "categoria": "accesorios",
+        "marca": "Apple",
+        "cantidad": 1,
+        "precio_unitario": 1200000,
+        "subtotal": 1200000
+      }
+    ]
+  }
+]

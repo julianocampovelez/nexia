@@ -1,4 +1,4 @@
-"""Configuración centralizada de logging para Nexia."""
+"""Centralized logging configuration for Nexia."""
 
 import logging
 import sys
@@ -10,10 +10,10 @@ DATE_FORMAT = "%Y-%m-%d %H:%M:%S"
 
 
 def setup_logging() -> None:
-    """Configura el logging global de la aplicación.
+    """Configure global application logging.
 
-    - En modo debug: nivel DEBUG, formato detallado.
-    - En producción: nivel INFO, formato detallado.
+    - Debug mode: DEBUG level with detailed format.
+    - Production: INFO level with detailed format.
     """
     level = logging.DEBUG if settings.debug else logging.INFO
 
@@ -25,6 +25,7 @@ def setup_logging() -> None:
         force=True,
     )
 
+    # Suppress noisy third-party loggers
     logging.getLogger("aiosqlite").setLevel(logging.WARNING)
     logging.getLogger("httpx").setLevel(logging.WARNING)
     logging.getLogger("httpcore").setLevel(logging.WARNING)
@@ -32,12 +33,12 @@ def setup_logging() -> None:
 
 
 def get_logger(name: str) -> logging.Logger:
-    """Retorna un logger configurado con el nombre del módulo.
+    """Return a configured logger for the given module.
 
     Args:
-        name: Nombre del módulo (típicamente __name__).
+        name: Module name (typically __name__).
 
     Returns:
-        Logger configurado.
+        Configured logger instance.
     """
     return logging.getLogger(name)

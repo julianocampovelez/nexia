@@ -6,9 +6,6 @@ Instalación con UV, uso de fastapi para backend, react para frontend flujo desd
 
 
 MEJORAS
-Quitar errores en el frontend que no son necesarios
-Cursosr pointer
-Logos desde lucide react
 mejorar la parte de gestión de usuarios
 Validación de usuarios
 

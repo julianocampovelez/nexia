@@ -1,0 +1,5 @@
+[
+  {"id": "cli_001", "nombre": "Carlos Gómez", "correo": "carlos.gomez@email.com", "cedula": "1001234567", "telefono": "3101234567"},
+  {"id": "cli_002", "nombre": "María López", "correo": "maria.lopez@email.com", "cedula": "1009876543", "telefono": "3209876543"},
+  {"id": "cli_003", "nombre": "Andrés Ruiz", "correo": "andres.ruiz@email.com", "cedula": "1005556789", "telefono": "3155556789"}
+]

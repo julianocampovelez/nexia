@@ -38,3 +38,4 @@ class AgentState(TypedDict, total=False):
     session_memory: SessionMemory
     turn_count: int
     pending_user_data: PendingUserData
+    summary: str

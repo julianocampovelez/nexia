@@ -88,17 +88,36 @@ class ProductKnowledgeStore:
         self._embeddings = None
         self._initialized = False
 
-    def search(self, query: str, limit: int | None = None) -> list[ProductSearchResult]:
-        """Performs semantic search over the product collection."""
+    def search(
+        self,
+        query: str,
+        limit: int | None = None,
+        filters: dict | None = None,
+    ) -> list[ProductSearchResult]:
+        """Performs semantic search over the product collection.
+
+        Args:
+            query: Text query for embedding-based similarity search.
+            limit: Max number of results.
+            filters: Optional Qdrant payload filters. Supported keys:
+                - categoria (str): exact match on product category
+                - marca (str): exact match on brand
+                - precio_min (int): minimum price (gte)
+                - precio_max (int): maximum price (lte)
+        """
         if not self._initialized or self._client is None:
             raise RuntimeError("Qdrant product store is not initialized.")
 
         if not query.strip():
             return []
 
+        # Build Qdrant filter from provided conditions
+        query_filter = self._build_filter(filters) if filters else None
+
         response = self._client.query_points(
             collection_name=self._settings.collection_name,
             query=self._get_embeddings().embed_query(query),
+            query_filter=query_filter,
             limit=limit or self._settings.top_k,
             with_payload=True,
         )
@@ -112,6 +131,48 @@ class ProductKnowledgeStore:
             )
 
         return results
+
+    @staticmethod
+    def _build_filter(filters: dict) -> models.Filter | None:
+        """Builds a Qdrant Filter from a dict of conditions."""
+        conditions: list = []
+
+        if categoria := filters.get("categoria"):
+            conditions.append(
+                models.FieldCondition(
+                    key="categoria",
+                    match=models.MatchValue(value=categoria.lower()),
+                )
+            )
+
+        if marca := filters.get("marca"):
+            conditions.append(
+                models.FieldCondition(
+                    key="marca",
+                    match=models.MatchValue(value=marca),
+                )
+            )
+
+        if precio_min := filters.get("precio_min"):
+            conditions.append(
+                models.FieldCondition(
+                    key="precio",
+                    range=models.Range(gte=precio_min),
+                )
+            )
+
+        if precio_max := filters.get("precio_max"):
+            conditions.append(
+                models.FieldCondition(
+                    key="precio",
+                    range=models.Range(lte=precio_max),
+                )
+            )
+
+        if not conditions:
+            return None
+
+        return models.Filter(must=conditions)
 
     # ─── Private ───
 

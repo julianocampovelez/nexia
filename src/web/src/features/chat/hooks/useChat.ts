@@ -10,7 +10,7 @@ export function useChat() {
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
       id: generateUUID(),
-      content: 'Bienvenido a Nexia. Soy tu asistente de compras inteligente. En qué puedo ayudarte hoy?',
+      content: '¡Bienvenido a **Nexia**! Tecnología que te conecta.\n\nSoy tu asistente impulsado por IA, diseñado para brindarte la mejor experiencia en productos electrónicos.\n\nPara comenzar, por favor indícame tu **número de cédula** y así podré ayudarte con:\n\n• Compras y recomendaciones de productos\n\n• Consultar el estado de tus pedidos\n\n• Soporte técnico\n\n',
       sender: 'agent',
       timestamp: new Date(),
     },

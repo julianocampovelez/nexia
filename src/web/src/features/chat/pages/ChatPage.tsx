@@ -95,14 +95,22 @@ export const ChatPage: FC = () => {
 
       {/* Barra superior con logo */}
       <nav
-        className="relative z-10 flex items-center justify-center px-4 py-3 bg-ink shadow-[0_2px_8px_rgba(0,0,0,0.1)]"
+        className="relative z-10 flex items-center justify-between px-4 py-3 sm:px-6 bg-ink shadow-[0_2px_8px_rgba(0,0,0,0.1)]"
         aria-label="Navegación principal"
       >
-        <img
-          src={logoNombre}
-          alt="Nexia - Asistente de la tecnología que te conecta"
-          className="h-[36px] sm:h-[44px] w-auto object-contain rounded-[3px]"
-        />
+        <div className="flex items-center gap-3">
+          <img
+            src={logoNombre}
+            alt="Nexia"
+            className="h-[30px] sm:h-[36px] w-auto object-contain rounded-[3px]"
+          />
+          <span className="text-[15px] sm:text-[16px] text-on-primary font-medium tracking-wide">
+            Tecnología que te conecta
+          </span>
+        </div>
+        <span className="text-[13px] sm:text-[14px] text-on-primary font-semibold tracking-wide">
+          AIsistente
+        </span>
       </nav>
 
       {/* Contenedor del chat */}
